@@ -1,0 +1,7 @@
+/app/src/main/java/com/company/search/controller/DocumentController.java
+/app/src/main/java/com/company/search/model/DocumentEntity.java
+/app/src/main/java/com/company/search/service/DocumentService.java
+/app/src/main/java/com/company/search/config/TenantContext.java
+/app/src/main/java/com/company/search/repository/DocumentRepository.java
+/app/src/main/java/com/company/search/config/TenantFilter.java
+/app/src/main/java/com/company/search/SearchServiceApplication.java
